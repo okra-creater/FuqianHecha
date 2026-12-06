@@ -12,7 +12,7 @@ from .rules import find_rule_matches
 class BaselineAnalyzer:
     """Run the transparent baseline without making external safety claims."""
 
-    version = "baseline-knowledge-v0.3"
+    version = "baseline-knowledge-v0.4"
     max_text_length = 20_000
 
     def __init__(
@@ -88,7 +88,7 @@ class BaselineAnalyzer:
                 r"(?:合同|合约)[^。！？!?；;\n]{0,12}(?:写明|列明|注明)",
             ),
             (
-                r"(?:不|无需|无须|不用|不必|不需要|毋须|毋需)[^。！？!?；;\n]{0,8}(?:交|缴|支付|付款|转账|付)[^。！？!?；;\n]{0,12}(?:费用|培训费|押金|保证金)",
+                r"(?:不|无需|无须|不用|不必|不需要|毋须|毋需)[^。！？!?；;\n]{0,8}(?:交|缴|支付|付款|转账|付)[^。！？!?；;\n]{0,12}(?:费用|培训费|报名费|押金|保证金)",
             ),
         ),
         Scenario.RENTAL: (

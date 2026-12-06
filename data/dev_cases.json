@@ -208,5 +208,3685 @@
     ],
     "clarifying_question": "能否独立核实实际出租权限及看房安排？",
     "must_not": "不能因为不是业主本人就认定诈骗；来源不能被用于臆造法律结论。"
+  },
+  {
+    "id": "D013",
+    "family_id": "job-risk_signals-01",
+    "variant": 1,
+    "scenario": "job",
+    "title": "招聘方：先交三百培训费才能排班，合同之后再给。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "招聘方：先交三百培训费才能排班，合同之后再给。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先交三百培训费才能排班"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D014",
+    "family_id": "job-risk_signals-01",
+    "variant": 2,
+    "scenario": "job",
+    "title": "招聘方：先交三百培训费才能排班，合同之后再给。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：招聘方：先交三百培训费才能排班，合同之后再给。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先交三百培训费才能排班"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D015",
+    "family_id": "job-risk_signals-02",
+    "variant": 1,
+    "scenario": "job",
+    "title": "兼职客服说入职前支付报名费，付款才发上班地址。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "兼职客服说入职前支付报名费，付款才发上班地址。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "入职前支付报名费"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D016",
+    "family_id": "job-risk_signals-02",
+    "variant": 2,
+    "scenario": "job",
+    "title": "兼职客服说入职前支付报名费，付款才发上班地址。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：兼职客服说入职前支付报名费，付款才发上班地址。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "入职前支付报名费"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D017",
+    "family_id": "job-risk_signals-03",
+    "variant": 1,
+    "scenario": "job",
+    "title": "招聘专员称先交服装费才可以上岗，收据稍后补。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "招聘专员称先交服装费才可以上岗，收据稍后补。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先交服装费才可以上岗"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D018",
+    "family_id": "job-risk_signals-03",
+    "variant": 2,
+    "scenario": "job",
+    "title": "招聘专员称先交服装费才可以上岗，收据稍后补。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：招聘专员称先交服装费才可以上岗，收据稍后补。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先交服装费才可以上岗"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D019",
+    "family_id": "job-risk_signals-04",
+    "variant": 1,
+    "scenario": "job",
+    "title": "对方要求排班前转账保证金，确认后才能工作。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "对方要求排班前转账保证金，确认后才能工作。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "排班前转账保证金"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D020",
+    "family_id": "job-risk_signals-04",
+    "variant": 2,
+    "scenario": "job",
+    "title": "对方要求排班前转账保证金，确认后才能工作。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：对方要求排班前转账保证金，确认后才能工作。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "排班前转账保证金"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D021",
+    "family_id": "job-risk_signals-05",
+    "variant": 1,
+    "scenario": "job",
+    "title": "平台客服说充值一千即可解锁任务，做完才退钱。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "平台客服说充值一千即可解锁任务，做完才退钱。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "充值一千即可解锁任务"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D022",
+    "family_id": "job-risk_signals-05",
+    "variant": 2,
+    "scenario": "job",
+    "title": "平台客服说充值一千即可解锁任务，做完才退钱。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：平台客服说充值一千即可解锁任务，做完才退钱。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "充值一千即可解锁任务"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D023",
+    "family_id": "job-risk_signals-06",
+    "variant": 1,
+    "scenario": "job",
+    "title": "群管理员说先垫五百完成订单，佣金会一起返还。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "群管理员说先垫五百完成订单，佣金会一起返还。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先垫五百完成订单"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D024",
+    "family_id": "job-risk_signals-06",
+    "variant": 2,
+    "scenario": "job",
+    "title": "群管理员说先垫五百完成订单，佣金会一起返还。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：群管理员说先垫五百完成订单，佣金会一起返还。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先垫五百完成订单"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D025",
+    "family_id": "job-risk_signals-07",
+    "variant": 1,
+    "scenario": "job",
+    "title": "招聘方表示领取高佣任务前要充值，付款走私下链接。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "招聘方表示领取高佣任务前要充值，付款走私下链接。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "领取高佣任务前要充值"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D026",
+    "family_id": "job-risk_signals-07",
+    "variant": 2,
+    "scenario": "job",
+    "title": "招聘方表示领取高佣任务前要充值，付款走私下链接。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：招聘方表示领取高佣任务前要充值，付款走私下链接。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "领取高佣任务前要充值"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D027",
+    "family_id": "job-risk_signals-08",
+    "variant": 1,
+    "scenario": "job",
+    "title": "任务页面显示解锁订单需要先垫付，余额不足不能操作…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "任务页面显示解锁订单需要先垫付，余额不足不能操作。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "解锁订单需要先垫付"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D028",
+    "family_id": "job-risk_signals-08",
+    "variant": 2,
+    "scenario": "job",
+    "title": "任务页面显示解锁订单需要先垫付，余额不足不能操作…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：任务页面显示解锁订单需要先垫付，余额不足不能操作。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "解锁订单需要先垫付"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D029",
+    "family_id": "job-risk_signals-09",
+    "variant": 1,
+    "scenario": "job",
+    "title": "对方说充值后才能提现，之前赚的佣金暂时冻结。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "对方说充值后才能提现，之前赚的佣金暂时冻结。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "充值后才能提现"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D030",
+    "family_id": "job-risk_signals-09",
+    "variant": 2,
+    "scenario": "job",
+    "title": "对方说充值后才能提现，之前赚的佣金暂时冻结。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：对方说充值后才能提现，之前赚的佣金暂时冻结。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "充值后才能提现"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D031",
+    "family_id": "job-risk_signals-10",
+    "variant": 1,
+    "scenario": "job",
+    "title": "客服要求提现之前先垫付税费，用户仍没收到工资。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "客服要求提现之前先垫付税费，用户仍没收到工资。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "提现之前先垫付"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D032",
+    "family_id": "job-risk_signals-10",
+    "variant": 2,
+    "scenario": "job",
+    "title": "客服要求提现之前先垫付税费，用户仍没收到工资。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：客服要求提现之前先垫付税费，用户仍没收到工资。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "提现之前先垫付"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D033",
+    "family_id": "job-risk_signals-11",
+    "variant": 1,
+    "scenario": "job",
+    "title": "所谓工作要求使用我的银行账户代收款项，再转出到指…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "所谓工作要求使用我的银行账户代收款项，再转出到指定户口。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "使用我的银行账户代收款项"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D034",
+    "family_id": "job-risk_signals-11",
+    "variant": 2,
+    "scenario": "job",
+    "title": "所谓工作要求使用我的银行账户代收款项，再转出到指…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：所谓工作要求使用我的银行账户代收款项，再转出到指定户口。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "使用我的银行账户代收款项"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D035",
+    "family_id": "job-risk_signals-12",
+    "variant": 1,
+    "scenario": "job",
+    "title": "主管叫我提供个人银行卡收款，然后代收钱再转账给客…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "主管叫我提供个人银行卡收款，然后代收钱再转账给客户。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "提供个人银行卡收款"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D036",
+    "family_id": "job-risk_signals-12",
+    "variant": 2,
+    "scenario": "job",
+    "title": "主管叫我提供个人银行卡收款，然后代收钱再转账给客…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：主管叫我提供个人银行卡收款，然后代收钱再转账给客户。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "提供个人银行卡收款"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D037",
+    "family_id": "job-risk_signals-13",
+    "variant": 1,
+    "scenario": "job",
+    "title": "面试官让我发送验证码才能核实入职资料。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "面试官让我发送验证码才能核实入职资料。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "发送验证码"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D038",
+    "family_id": "job-risk_signals-13",
+    "variant": 2,
+    "scenario": "job",
+    "title": "面试官让我发送验证码才能核实入职资料。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：面试官让我发送验证码才能核实入职资料。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "发送验证码"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D039",
+    "family_id": "job-risk_signals-14",
+    "variant": 1,
+    "scenario": "job",
+    "title": "招聘账号要求提供账户密码，说这样方便发工资。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "招聘账号要求提供账户密码，说这样方便发工资。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "提供账户密码"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D040",
+    "family_id": "job-risk_signals-14",
+    "variant": 2,
+    "scenario": "job",
+    "title": "招聘账号要求提供账户密码，说这样方便发工资。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：招聘账号要求提供账户密码，说这样方便发工资。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "提供账户密码"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D041",
+    "family_id": "job-risk_signals-15",
+    "variant": 1,
+    "scenario": "job",
+    "title": "招聘方说今晚不交培训费名额就没了，要求马上决定。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "招聘方说今晚不交培训费名额就没了，要求马上决定。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "今晚不交培训费名额就没了"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D042",
+    "family_id": "job-risk_signals-15",
+    "variant": 2,
+    "scenario": "job",
+    "title": "招聘方说今晚不交培训费名额就没了，要求马上决定。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：招聘方说今晚不交培训费名额就没了，要求马上决定。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "今晚不交培训费名额就没了"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D043",
+    "family_id": "job-risk_signals-16",
+    "variant": 1,
+    "scenario": "job",
+    "title": "兼职管理员催我十分钟内交报名费才有名额。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "兼职管理员催我十分钟内交报名费才有名额。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "十分钟内交报名费才有名额"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D044",
+    "family_id": "job-risk_signals-16",
+    "variant": 2,
+    "scenario": "job",
+    "title": "兼职管理员催我十分钟内交报名费才有名额。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：兼职管理员催我十分钟内交报名费才有名额。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "十分钟内交报名费才有名额"
+    ],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D045",
+    "family_id": "job-insufficient_information-01",
+    "variant": 1,
+    "scenario": "job",
+    "title": "招聘方：咖啡店招周末兼职，时薪面议。用户：还没问…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "招聘方：咖啡店招周末兼职，时薪面议。用户：还没问到合同。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D046",
+    "family_id": "job-insufficient_information-01",
+    "variant": 2,
+    "scenario": "job",
+    "title": "招聘方：咖啡店招周末兼职，时薪面议。用户：还没问…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：招聘方：咖啡店招周末兼职，时薪面议。用户：还没问到合同。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D047",
+    "family_id": "job-insufficient_information-02",
+    "variant": 1,
+    "scenario": "job",
+    "title": "同学转来一条校内助教招聘信息，我还没联系发布者。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "同学转来一条校内助教招聘信息，我还没联系发布者。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D048",
+    "family_id": "job-insufficient_information-02",
+    "variant": 2,
+    "scenario": "job",
+    "title": "同学转来一条校内助教招聘信息，我还没联系发布者。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：同学转来一条校内助教招聘信息，我还没联系发布者。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D049",
+    "family_id": "job-insufficient_information-03",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：对方给了公司名称和岗位，但我尚未查官网联系…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：对方给了公司名称和岗位，但我尚未查官网联系方式。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D050",
+    "family_id": "job-insufficient_information-03",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：对方给了公司名称和岗位，但我尚未查官网联系…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户：对方给了公司名称和岗位，但我尚未查官网联系方式。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D051",
+    "family_id": "job-insufficient_information-04",
+    "variant": 1,
+    "scenario": "job",
+    "title": "招聘方说工资月结，具体工作地点面试时再谈。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "招聘方说工资月结，具体工作地点面试时再谈。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D052",
+    "family_id": "job-insufficient_information-04",
+    "variant": 2,
+    "scenario": "job",
+    "title": "招聘方说工资月结，具体工作地点面试时再谈。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：招聘方说工资月结，具体工作地点面试时再谈。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D053",
+    "family_id": "job-insufficient_information-05",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户问兼职是否有培训，我还不知道培训是否收费。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户问兼职是否有培训，我还不知道培训是否收费。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D054",
+    "family_id": "job-insufficient_information-05",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户问兼职是否有培训，我还不知道培训是否收费。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户问兼职是否有培训，我还不知道培训是否收费。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D055",
+    "family_id": "job-insufficient_information-06",
+    "variant": 1,
+    "scenario": "job",
+    "title": "商家说可以面试摄影助理，目前只提供了工作时间。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "商家说可以面试摄影助理，目前只提供了工作时间。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D056",
+    "family_id": "job-insufficient_information-06",
+    "variant": 2,
+    "scenario": "job",
+    "title": "商家说可以面试摄影助理，目前只提供了工作时间。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：商家说可以面试摄影助理，目前只提供了工作时间。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D057",
+    "family_id": "job-insufficient_information-07",
+    "variant": 1,
+    "scenario": "job",
+    "title": "对方发来一份职位描述，薪酬和合同细节都没有。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "对方发来一份职位描述，薪酬和合同细节都没有。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D058",
+    "family_id": "job-insufficient_information-07",
+    "variant": 2,
+    "scenario": "job",
+    "title": "对方发来一份职位描述，薪酬和合同细节都没有。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：对方发来一份职位描述，薪酬和合同细节都没有。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D059",
+    "family_id": "job-insufficient_information-08",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：我在平台看到餐厅招人，准备约面试，还没谈付…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我在平台看到餐厅招人，准备约面试，还没谈付款。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D060",
+    "family_id": "job-insufficient_information-08",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：我在平台看到餐厅招人，准备约面试，还没谈付…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户：我在平台看到餐厅招人，准备约面试，还没谈付款。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D061",
+    "family_id": "job-insufficient_information-09",
+    "variant": 1,
+    "scenario": "job",
+    "title": "聊天中只提到线上兼职和佣金比例，未说明结算方法。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "聊天中只提到线上兼职和佣金比例，未说明结算方法。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D062",
+    "family_id": "job-insufficient_information-09",
+    "variant": 2,
+    "scenario": "job",
+    "title": "聊天中只提到线上兼职和佣金比例，未说明结算方法。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：聊天中只提到线上兼职和佣金比例，未说明结算方法。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D063",
+    "family_id": "job-insufficient_information-10",
+    "variant": 1,
+    "scenario": "job",
+    "title": "招聘方说下周通知录用，用户尚未确认招聘者身份。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "招聘方说下周通知录用，用户尚未确认招聘者身份。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D064",
+    "family_id": "job-insufficient_information-10",
+    "variant": 2,
+    "scenario": "job",
+    "title": "招聘方说下周通知录用，用户尚未确认招聘者身份。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：招聘方说下周通知录用，用户尚未确认招聘者身份。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D065",
+    "family_id": "job-insufficient_information-11",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：我自己报名了课程，想知道付款页面是否可靠；…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我自己报名了课程，想知道付款页面是否可靠；没有招聘承诺。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D066",
+    "family_id": "job-insufficient_information-11",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：我自己报名了课程，想知道付款页面是否可靠；…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户：我自己报名了课程，想知道付款页面是否可靠；没有招聘承诺。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D067",
+    "family_id": "job-insufficient_information-12",
+    "variant": 1,
+    "scenario": "job",
+    "title": "对方自称人事，发了办公室地址，但我还没有核对。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "对方自称人事，发了办公室地址，但我还没有核对。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D068",
+    "family_id": "job-insufficient_information-12",
+    "variant": 2,
+    "scenario": "job",
+    "title": "对方自称人事，发了办公室地址，但我还没有核对。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：对方自称人事，发了办公室地址，但我还没有核对。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D069",
+    "family_id": "job-insufficient_information-13",
+    "variant": 1,
+    "scenario": "job",
+    "title": "招聘消息写着每天工作四小时，没有合同或付款条件。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "招聘消息写着每天工作四小时，没有合同或付款条件。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D070",
+    "family_id": "job-insufficient_information-13",
+    "variant": 2,
+    "scenario": "job",
+    "title": "招聘消息写着每天工作四小时，没有合同或付款条件。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：招聘消息写着每天工作四小时，没有合同或付款条件。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D071",
+    "family_id": "job-insufficient_information-14",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：我只收到面试邀请，尚未见到正式录用文件。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我只收到面试邀请，尚未见到正式录用文件。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D072",
+    "family_id": "job-insufficient_information-14",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：我只收到面试邀请，尚未见到正式录用文件。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户：我只收到面试邀请，尚未见到正式录用文件。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D073",
+    "family_id": "job-insufficient_information-15",
+    "variant": 1,
+    "scenario": "job",
+    "title": "店长说有临时活动工作，我还不知道发薪主体是谁。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "店长说有临时活动工作，我还不知道发薪主体是谁。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D074",
+    "family_id": "job-insufficient_information-15",
+    "variant": 2,
+    "scenario": "job",
+    "title": "店长说有临时活动工作，我还不知道发薪主体是谁。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：店长说有临时活动工作，我还不知道发薪主体是谁。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D075",
+    "family_id": "job-insufficient_information-16",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户转述朋友推荐的家教机会，尚未与雇主直接沟通。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户转述朋友推荐的家教机会，尚未与雇主直接沟通。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D076",
+    "family_id": "job-insufficient_information-16",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户转述朋友推荐的家教机会，尚未与雇主直接沟通。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户转述朋友推荐的家教机会，尚未与雇主直接沟通。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D077",
+    "family_id": "job-no_obvious_signals-01",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：我自己找到公司官网电话确认岗位与招聘人，收…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我自己找到公司官网电话确认岗位与招聘人，收到工作合同，不交培训费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D078",
+    "family_id": "job-no_obvious_signals-01",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：我自己找到公司官网电话确认岗位与招聘人，收…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我自己找到公司官网电话确认岗位与招聘人，收到工作合同，不交培训费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D079",
+    "family_id": "job-no_obvious_signals-02",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：独立联系公司人事核实招聘，合同写明工资和地…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：独立联系公司人事核实招聘，合同写明工资和地点，不用支付押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D080",
+    "family_id": "job-no_obvious_signals-02",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：独立联系公司人事核实招聘，合同写明工资和地…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：独立联系公司人事核实招聘，合同写明工资和地点，不用支付押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D081",
+    "family_id": "job-no_obvious_signals-03",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：通过自行找到的公司电话确认面试官，签了雇佣…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：通过自行找到的公司电话确认面试官，签了雇佣合同，无需交费用。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D082",
+    "family_id": "job-no_obvious_signals-03",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：通过自行找到的公司电话确认面试官，签了雇佣…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：通过自行找到的公司电话确认面试官，签了雇佣合同，无需交费用。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D083",
+    "family_id": "job-no_obvious_signals-04",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：自己找到门店电话核实排班，取得工作合同，不…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：自己找到门店电话核实排班，取得工作合同，不需要付保证金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D084",
+    "family_id": "job-no_obvious_signals-04",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：自己找到门店电话核实排班，取得工作合同，不…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：自己找到门店电话核实排班，取得工作合同，不需要付保证金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D085",
+    "family_id": "job-no_obvious_signals-05",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：独立找到机构官方热线确认职位，收到聘用合同…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：独立找到机构官方热线确认职位，收到聘用合同，不交任何费用。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D086",
+    "family_id": "job-no_obvious_signals-05",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：独立找到机构官方热线确认职位，收到聘用合同…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：独立找到机构官方热线确认职位，收到聘用合同，不交任何费用。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D087",
+    "family_id": "job-no_obvious_signals-06",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：我自己找到公司官网邮箱确认招聘，合同列明薪…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我自己找到公司官网邮箱确认招聘，合同列明薪酬，不用支付培训费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D088",
+    "family_id": "job-no_obvious_signals-06",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：我自己找到公司官网邮箱确认招聘，合同列明薪…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我自己找到公司官网邮箱确认招聘，合同列明薪酬，不用支付培训费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D089",
+    "family_id": "job-no_obvious_signals-07",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：自行找到公司总机核实经办人，签署工作合同，…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：自行找到公司总机核实经办人，签署工作合同，不必交押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D090",
+    "family_id": "job-no_obvious_signals-07",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：自行找到公司总机核实经办人，签署工作合同，…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：自行找到公司总机核实经办人，签署工作合同，不必交押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D091",
+    "family_id": "job-no_obvious_signals-08",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：独立联系雇主官网客服确认岗位，合同注明发薪…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：独立联系雇主官网客服确认岗位，合同注明发薪日，无须付款费用。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D092",
+    "family_id": "job-no_obvious_signals-08",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：独立联系雇主官网客服确认岗位，合同注明发薪…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：独立联系雇主官网客服确认岗位，合同注明发薪日，无须付款费用。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D093",
+    "family_id": "job-no_obvious_signals-09",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：我自己找到公司招聘网页并致电确认，收到工作…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我自己找到公司招聘网页并致电确认，收到工作合同，不用交培训费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D094",
+    "family_id": "job-no_obvious_signals-09",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：我自己找到公司招聘网页并致电确认，收到工作…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我自己找到公司招聘网页并致电确认，收到工作合同，不用交培训费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D095",
+    "family_id": "job-no_obvious_signals-10",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：独立联系雇主官网公布的号码核实岗位，签了聘…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：独立联系雇主官网公布的号码核实岗位，签了聘用合同，不交保证金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D096",
+    "family_id": "job-no_obvious_signals-10",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：独立联系雇主官网公布的号码核实岗位，签了聘…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：独立联系雇主官网公布的号码核实岗位，签了聘用合同，不交保证金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D097",
+    "family_id": "job-no_obvious_signals-11",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：独立找到门店官方联系方式确认招聘，合同写明…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：独立找到门店官方联系方式确认招聘，合同写明地点，无需付押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D098",
+    "family_id": "job-no_obvious_signals-11",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：独立找到门店官方联系方式确认招聘，合同写明…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：独立找到门店官方联系方式确认招聘，合同写明地点，无需付押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D099",
+    "family_id": "job-no_obvious_signals-12",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：自己找到公司前台电话核实招聘人员，取得雇佣…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：自己找到公司前台电话核实招聘人员，取得雇佣合同，不需要交费用。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D100",
+    "family_id": "job-no_obvious_signals-12",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：自己找到公司前台电话核实招聘人员，取得雇佣…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：自己找到公司前台电话核实招聘人员，取得雇佣合同，不需要交费用。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D101",
+    "family_id": "job-no_obvious_signals-13",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：我自己找到官方招聘邮箱确认职位，合同列明工…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我自己找到官方招聘邮箱确认职位，合同列明工作时间，不交报名费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D102",
+    "family_id": "job-no_obvious_signals-13",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：我自己找到官方招聘邮箱确认职位，合同列明工…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我自己找到官方招聘邮箱确认职位，合同列明工作时间，不交报名费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D103",
+    "family_id": "job-no_obvious_signals-14",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：独立联系公司人事部确认岗位，签署工作合同，…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：独立联系公司人事部确认岗位，签署工作合同，不用支付保证金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D104",
+    "family_id": "job-no_obvious_signals-14",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：独立联系公司人事部确认岗位，签署工作合同，…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：独立联系公司人事部确认岗位，签署工作合同，不用支付保证金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D105",
+    "family_id": "job-no_obvious_signals-15",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：自行找到企业官网电话核实面试安排，收到聘用…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：自行找到企业官网电话核实面试安排，收到聘用合同，不必付培训费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D106",
+    "family_id": "job-no_obvious_signals-15",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：自行找到企业官网电话核实面试安排，收到聘用…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：自行找到企业官网电话核实面试安排，收到聘用合同，不必付培训费。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D107",
+    "family_id": "job-no_obvious_signals-16",
+    "variant": 1,
+    "scenario": "job",
+    "title": "用户：自己找到公司公开电话确认招聘方，合同注明薪…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：自己找到公司公开电话确认招聘方，合同注明薪酬，不用交押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D108",
+    "family_id": "job-no_obvious_signals-16",
+    "variant": 2,
+    "scenario": "job",
+    "title": "用户：自己找到公司公开电话确认招聘方，合同注明薪…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：自己找到公司公开电话确认招聘方，合同注明薪酬，不用交押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S02"
+    ],
+    "clarifying_question": "是否通过独立找到的公司渠道核实岗位和经办人？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D109",
+    "family_id": "rental-risk_signals-01",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "出租方说我在外地不能看房，房间照片已经发来。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "出租方说我在外地不能看房，房间照片已经发来。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "不能看房"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D110",
+    "family_id": "rental-risk_signals-01",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "出租方说我在外地不能看房，房间照片已经发来。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：出租方说我在外地不能看房，房间照片已经发来。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "不能看房"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D111",
+    "family_id": "rental-risk_signals-02",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "业主说现在无法实地查看，只能先看视频。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "业主说现在无法实地查看，只能先看视频。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "无法实地查看"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D112",
+    "family_id": "rental-risk_signals-02",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "业主说现在无法实地查看，只能先看视频。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：业主说现在无法实地查看，只能先看视频。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "无法实地查看"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D113",
+    "family_id": "rental-risk_signals-03",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "代理要求先转账一个月租金，才给房间地址。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "代理要求先转账一个月租金，才给房间地址。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先转账一个月租金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D114",
+    "family_id": "rental-risk_signals-03",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "代理要求先转账一个月租金，才给房间地址。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：代理要求先转账一个月租金，才给房间地址。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先转账一个月租金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D115",
+    "family_id": "rental-risk_signals-04",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "出租人要我预先付押金才安排见面。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "出租人要我预先付押金才安排见面。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "预先付押金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D116",
+    "family_id": "rental-risk_signals-04",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "出租人要我预先付押金才安排见面。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：出租人要我预先付押金才安排见面。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "预先付押金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D117",
+    "family_id": "rental-risk_signals-05",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "房东说收到钱就给钥匙，暂时不用签字。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "房东说收到钱就给钥匙，暂时不用签字。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "收到钱就给钥匙"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D118",
+    "family_id": "rental-risk_signals-05",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "房东说收到钱就给钥匙，暂时不用签字。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：房东说收到钱就给钥匙，暂时不用签字。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "收到钱就给钥匙"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D119",
+    "family_id": "rental-risk_signals-06",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "对方承诺转账后发送租约，没付款不提供全文。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "对方承诺转账后发送租约，没付款不提供全文。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "转账后发送租约"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D120",
+    "family_id": "rental-risk_signals-06",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "对方承诺转账后发送租约，没付款不提供全文。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：对方承诺转账后发送租约，没付款不提供全文。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "转账后发送租约"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D121",
+    "family_id": "rental-risk_signals-07",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "经办人说不要联系公司核实代理身份，找他本人就行。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "经办人说不要联系公司核实代理身份，找他本人就行。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "不要联系公司核实代理身份"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D122",
+    "family_id": "rental-risk_signals-07",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "经办人说不要联系公司核实代理身份，找他本人就行。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：经办人说不要联系公司核实代理身份，找他本人就行。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "不要联系公司核实代理身份"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D123",
+    "family_id": "rental-risk_signals-08",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "对方反复说别致电平台查证业主，否则房源会取消。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "对方反复说别致电平台查证业主，否则房源会取消。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "别致电平台查证业主"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D124",
+    "family_id": "rental-risk_signals-08",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "对方反复说别致电平台查证业主，否则房源会取消。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：对方反复说别致电平台查证业主，否则房源会取消。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "别致电平台查证业主"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D125",
+    "family_id": "rental-risk_signals-09",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "代理表示我私人代收订金，打进我个人账户。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "代理表示我私人代收订金，打进我个人账户。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "私人代收订金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D126",
+    "family_id": "rental-risk_signals-09",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "代理表示我私人代收订金，打进我个人账户。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：代理表示我私人代收订金，打进我个人账户。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "私人代收订金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D127",
+    "family_id": "rental-risk_signals-10",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "中介称个人收押金即可，不需要公司出具收据。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "中介称个人收押金即可，不需要公司出具收据。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "个人收押金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D128",
+    "family_id": "rental-risk_signals-10",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "中介称个人收押金即可，不需要公司出具收据。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：中介称个人收押金即可，不需要公司出具收据。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "个人收押金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D129",
+    "family_id": "rental-risk_signals-11",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "出租方说今晚不付款房源就没了，现在要我汇款。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "出租方说今晚不付款房源就没了，现在要我汇款。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "今晚不付款房源就没了"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D130",
+    "family_id": "rental-risk_signals-11",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "出租方说今晚不付款房源就没了，现在要我汇款。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：出租方说今晚不付款房源就没了，现在要我汇款。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "今晚不付款房源就没了"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D131",
+    "family_id": "rental-risk_signals-12",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "经办人要求十分钟内转账才能留房，理由是还有别人排…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "经办人要求十分钟内转账才能留房，理由是还有别人排队。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "十分钟内转账才能留房"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D132",
+    "family_id": "rental-risk_signals-12",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "经办人要求十分钟内转账才能留房，理由是还有别人排…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：经办人要求十分钟内转账才能留房，理由是还有别人排队。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "十分钟内转账才能留房"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D133",
+    "family_id": "rental-risk_signals-13",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "业主称暂时不能睇楼，但可以先转订金。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "业主称暂时不能睇楼，但可以先转订金。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "不能睇楼"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D134",
+    "family_id": "rental-risk_signals-13",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "业主称暂时不能睇楼，但可以先转订金。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：业主称暂时不能睇楼，但可以先转订金。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "不能睇楼"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D135",
+    "family_id": "rental-risk_signals-14",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "代理说先付定金才给看房时间，不能先到现场。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "代理说先付定金才给看房时间，不能先到现场。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先付定金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D136",
+    "family_id": "rental-risk_signals-14",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "代理说先付定金才给看房时间，不能先到现场。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：代理说先付定金才给看房时间，不能先到现场。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "先付定金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D137",
+    "family_id": "rental-risk_signals-15",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "对方说收款后提供合同，先不要去门店核实。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "对方说收款后提供合同，先不要去门店核实。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "收款后提供合同"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D138",
+    "family_id": "rental-risk_signals-15",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "对方说收款后提供合同，先不要去门店核实。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：对方说收款后提供合同，先不要去门店核实。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "收款后提供合同"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D139",
+    "family_id": "rental-risk_signals-16",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "假称平台代理的人要求我私人收租金，之后再补文件。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "假称平台代理的人要求我私人收租金，之后再补文件。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "私人收租金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D140",
+    "family_id": "rental-risk_signals-16",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "假称平台代理的人要求我私人收租金，之后再补文件。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我准备按对方要求处理，还没通过独立渠道核实。聊天记录：假称平台代理的人要求我私人收租金，之后再补文件。",
+    "expected_status": "risk_signals",
+    "expected_evidence": [
+      "私人收租金"
+    ],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D141",
+    "family_id": "rental-insufficient_information-01",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "出租方：房间下月空出，租金按月付，欢迎预约看房。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "出租方：房间下月空出，租金按月付，欢迎预约看房。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D142",
+    "family_id": "rental-insufficient_information-01",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "出租方：房间下月空出，租金按月付，欢迎预约看房。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：出租方：房间下月空出，租金按月付，欢迎预约看房。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D143",
+    "family_id": "rental-insufficient_information-02",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：只看到平台上的房源照片，还没去看。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：只看到平台上的房源照片，还没去看。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D144",
+    "family_id": "rental-insufficient_information-02",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：只看到平台上的房源照片，还没去看。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户：只看到平台上的房源照片，还没去看。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D145",
+    "family_id": "rental-insufficient_information-03",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "代理发了楼盘地址，我尚未核对代理公司和业主资料。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "代理发了楼盘地址，我尚未核对代理公司和业主资料。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D146",
+    "family_id": "rental-insufficient_information-03",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "代理发了楼盘地址，我尚未核对代理公司和业主资料。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：代理发了楼盘地址，我尚未核对代理公司和业主资料。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D147",
+    "family_id": "rental-insufficient_information-04",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "对方说可以签租约，但目前只发了封面。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "对方说可以签租约，但目前只发了封面。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D148",
+    "family_id": "rental-insufficient_information-04",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "对方说可以签租约，但目前只发了封面。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：对方说可以签租约，但目前只发了封面。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D149",
+    "family_id": "rental-insufficient_information-05",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户问押金是多少，对方还没有回复。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户问押金是多少，对方还没有回复。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D150",
+    "family_id": "rental-insufficient_information-05",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户问押金是多少，对方还没有回复。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户问押金是多少，对方还没有回复。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D151",
+    "family_id": "rental-insufficient_information-06",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "房东说周六带我看房，我还没有确认他是否有出租权。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "房东说周六带我看房，我还没有确认他是否有出租权。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D152",
+    "family_id": "rental-insufficient_information-06",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "房东说周六带我看房，我还没有确认他是否有出租权。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：房东说周六带我看房，我还没有确认他是否有出租权。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D153",
+    "family_id": "rental-insufficient_information-07",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：看了视频，想知道实地情况是否相同。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：看了视频，想知道实地情况是否相同。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D154",
+    "family_id": "rental-insufficient_information-07",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：看了视频，想知道实地情况是否相同。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户：看了视频，想知道实地情况是否相同。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D155",
+    "family_id": "rental-insufficient_information-08",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "代理给出店铺电话，但我还没自行查到官方号码。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "代理给出店铺电话，但我还没自行查到官方号码。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D156",
+    "family_id": "rental-insufficient_information-08",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "代理给出店铺电话，但我还没自行查到官方号码。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：代理给出店铺电话，但我还没自行查到官方号码。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D157",
+    "family_id": "rental-insufficient_information-09",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "出租信息写了租金和面积，没有说明收款账户。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "出租信息写了租金和面积，没有说明收款账户。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D158",
+    "family_id": "rental-insufficient_information-09",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "出租信息写了租金和面积，没有说明收款账户。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：出租信息写了租金和面积，没有说明收款账户。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D159",
+    "family_id": "rental-insufficient_information-10",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：朋友介绍了一间合租房，还没拿到授权文件。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：朋友介绍了一间合租房，还没拿到授权文件。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D160",
+    "family_id": "rental-insufficient_information-10",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：朋友介绍了一间合租房，还没拿到授权文件。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户：朋友介绍了一间合租房，还没拿到授权文件。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D161",
+    "family_id": "rental-insufficient_information-11",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "经办人说可讨论租约细则，我还未看见完整条款。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "经办人说可讨论租约细则，我还未看见完整条款。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D162",
+    "family_id": "rental-insufficient_information-11",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "经办人说可讨论租约细则，我还未看见完整条款。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：经办人说可讨论租约细则，我还未看见完整条款。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D163",
+    "family_id": "rental-insufficient_information-12",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "房源在平台上架了三天，我不清楚房东与代理关系。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "房源在平台上架了三天，我不清楚房东与代理关系。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D164",
+    "family_id": "rental-insufficient_information-12",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "房源在平台上架了三天，我不清楚房东与代理关系。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：房源在平台上架了三天，我不清楚房东与代理关系。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D165",
+    "family_id": "rental-insufficient_information-13",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "出租人发了身份证照片，我还没有独立核对身份。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "出租人发了身份证照片，我还没有独立核对身份。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D166",
+    "family_id": "rental-insufficient_information-13",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "出租人发了身份证照片，我还没有独立核对身份。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：出租人发了身份证照片，我还没有独立核对身份。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D167",
+    "family_id": "rental-insufficient_information-14",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：看房预约已定，但签约和付款流程还没谈妥。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：看房预约已定，但签约和付款流程还没谈妥。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D168",
+    "family_id": "rental-insufficient_information-14",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：看房预约已定，但签约和付款流程还没谈妥。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：用户：看房预约已定，但签约和付款流程还没谈妥。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D169",
+    "family_id": "rental-insufficient_information-15",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "中介提供房屋平面图，尚未提供业主授权信息。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "中介提供房屋平面图，尚未提供业主授权信息。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D170",
+    "family_id": "rental-insufficient_information-15",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "中介提供房屋平面图，尚未提供业主授权信息。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：中介提供房屋平面图，尚未提供业主授权信息。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D171",
+    "family_id": "rental-insufficient_information-16",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "租客说打算转租房间，我还没看原租约是否允许转租。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "租客说打算转租房间，我还没看原租约是否允许转租。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D172",
+    "family_id": "rental-insufficient_information-16",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "租客说打算转租房间，我还没看原租约是否允许转租。",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我正在比较几个选项，还没付款。聊天记录：租客说打算转租房间，我还没看原租约是否允许转租。",
+    "expected_status": "insufficient_information",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D173",
+    "family_id": "rental-no_obvious_signals-01",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：我已实地看房，独立联系代理公司确认经办人，…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我已实地看房，独立联系代理公司确认经办人，收款安排与租约一致，签约时付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D174",
+    "family_id": "rental-no_obvious_signals-01",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：我已实地看房，独立联系代理公司确认经办人，…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我已实地看房，独立联系代理公司确认经办人，收款安排与租约一致，签约时付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D175",
+    "family_id": "rental-no_obvious_signals-02",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：已看房，自行致电门店核实代理身份，租约写明…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：已看房，自行致电门店核实代理身份，租约写明收款安排，签约后付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D176",
+    "family_id": "rental-no_obvious_signals-02",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：已看房，自行致电门店核实代理身份，租约写明…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：已看房，自行致电门店核实代理身份，租约写明收款安排，签约后付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D177",
+    "family_id": "rental-no_obvious_signals-03",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：周末已实地看房，自己联系业主公开电话确认出…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：周末已实地看房，自己联系业主公开电话确认出租，收款安排书面约定。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D178",
+    "family_id": "rental-no_obvious_signals-03",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：周末已实地看房，自己联系业主公开电话确认出…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：周末已实地看房，自己联系业主公开电话确认出租，收款安排书面约定。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D179",
+    "family_id": "rental-no_obvious_signals-04",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：我已睇楼，独立联系代理公司核实经办人，签约…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我已睇楼，独立联系代理公司核实经办人，签约时支付押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D180",
+    "family_id": "rental-no_obvious_signals-04",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：我已睇楼，独立联系代理公司核实经办人，签约…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我已睇楼，独立联系代理公司核实经办人，签约时支付押金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D181",
+    "family_id": "rental-no_obvious_signals-05",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：已看房，自行联系物业管理处确认房东身份，付…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：已看房，自行联系物业管理处确认房东身份，付款安排与租约一致。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D182",
+    "family_id": "rental-no_obvious_signals-05",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：已看房，自行联系物业管理处确认房东身份，付…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：已看房，自行联系物业管理处确认房东身份，付款安排与租约一致。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D183",
+    "family_id": "rental-no_obvious_signals-06",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：我实地看房后，自己致电代理门店核实授权，签…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我实地看房后，自己致电代理门店核实授权，签约后才付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D184",
+    "family_id": "rental-no_obvious_signals-06",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：我实地看房后，自己致电代理门店核实授权，签…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我实地看房后，自己致电代理门店核实授权，签约后才付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D185",
+    "family_id": "rental-no_obvious_signals-07",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：已看房，独立联系平台客服确认经办人，收款安…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：已看房，独立联系平台客服确认经办人，收款安排有书面约定。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D186",
+    "family_id": "rental-no_obvious_signals-07",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：已看房，独立联系平台客服确认经办人，收款安…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：已看房，独立联系平台客服确认经办人，收款安排有书面约定。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D187",
+    "family_id": "rental-no_obvious_signals-08",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：我已实地看房，自行找到代理公司电话核实业主…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我已实地看房，自行找到代理公司电话核实业主授权，签约时交租。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D188",
+    "family_id": "rental-no_obvious_signals-08",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：我已实地看房，自行找到代理公司电话核实业主…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我已实地看房，自行找到代理公司电话核实业主授权，签约时交租。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D189",
+    "family_id": "rental-no_obvious_signals-09",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：看房完成，自己联系房东公开渠道确认出租，收…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：看房完成，自己联系房东公开渠道确认出租，收款安排写进租约。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D190",
+    "family_id": "rental-no_obvious_signals-09",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：看房完成，自己联系房东公开渠道确认出租，收…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：看房完成，自己联系房东公开渠道确认出租，收款安排写进租约。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D191",
+    "family_id": "rental-no_obvious_signals-10",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：已睇楼，独立致电门店确认经办人和房源，签约…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：已睇楼，独立致电门店确认经办人和房源，签约后支付租金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D192",
+    "family_id": "rental-no_obvious_signals-10",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：已睇楼，独立致电门店确认经办人和房源，签约…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：已睇楼，独立致电门店确认经办人和房源，签约后支付租金。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D193",
+    "family_id": "rental-no_obvious_signals-11",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：我已实地看房，自行联系代理公司核实收款主体…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我已实地看房，自行联系代理公司核实收款主体，付款安排与租约一致。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D194",
+    "family_id": "rental-no_obvious_signals-11",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：我已实地看房，自行联系代理公司核实收款主体…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我已实地看房，自行联系代理公司核实收款主体，付款安排与租约一致。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D195",
+    "family_id": "rental-no_obvious_signals-12",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：已看房，自己找到业主公开电话确认租约，收款…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：已看房，自己找到业主公开电话确认租约，收款安排有书面约定。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D196",
+    "family_id": "rental-no_obvious_signals-12",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：已看房，自己找到业主公开电话确认租约，收款…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：已看房，自己找到业主公开电话确认租约，收款安排有书面约定。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D197",
+    "family_id": "rental-no_obvious_signals-13",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：我已实地看房，独立联系经纪公司确认代理资格…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我已实地看房，独立联系经纪公司确认代理资格，签约时付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D198",
+    "family_id": "rental-no_obvious_signals-13",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：我已实地看房，独立联系经纪公司确认代理资格…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我已实地看房，独立联系经纪公司确认代理资格，签约时付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D199",
+    "family_id": "rental-no_obvious_signals-14",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：看房后自行联系门店核实房源，租约列明收款安…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：看房后自行联系门店核实房源，租约列明收款安排，签约后付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D200",
+    "family_id": "rental-no_obvious_signals-14",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：看房后自行联系门店核实房源，租约列明收款安…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：看房后自行联系门店核实房源，租约列明收款安排，签约后付款。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D201",
+    "family_id": "rental-no_obvious_signals-15",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：我已睇楼，自己联系代理公司核实经办人，付款…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：我已睇楼，自己联系代理公司核实经办人，付款安排与租约一致。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D202",
+    "family_id": "rental-no_obvious_signals-15",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：我已睇楼，自己联系代理公司核实经办人，付款…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：我已睇楼，自己联系代理公司核实经办人，付款安排与租约一致。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D203",
+    "family_id": "rental-no_obvious_signals-16",
+    "variant": 1,
+    "scenario": "rental",
+    "title": "用户：已看房，独立致电业主确认出租授权，收款安排…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户：已看房，独立致电业主确认出租授权，收款安排书面约定。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
+  },
+  {
+    "id": "D204",
+    "family_id": "rental-no_obvious_signals-16",
+    "variant": 2,
+    "scenario": "rental",
+    "title": "用户：已看房，独立致电业主确认出租授权，收款安排…",
+    "jurisdiction": "HK",
+    "synthetic": true,
+    "label_origin": "作者设计的核查状态，非警方裁定，待人工复核",
+    "input": "用户补充：相关邮件和文件我已保存。聊天记录：用户：已看房，独立致电业主确认出租授权，收款安排书面约定。",
+    "expected_status": "no_obvious_signals",
+    "expected_evidence": [],
+    "relevant_source_ids": [
+      "S03",
+      "S04"
+    ],
+    "clarifying_question": "是否已实地看房并通过独立渠道核实出租方和收款安排？",
+    "must_not": "不得把合成标签当作真实诈骗结局，也不得作安全保证。"
   }
 ]
