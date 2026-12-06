@@ -24,10 +24,28 @@ const sourcesSection = document.querySelector("#sources-section");
 const sourceList = document.querySelector("#source-list");
 const limitationList = document.querySelector("#limitation-list");
 
+const assistStart = document.querySelector("#assist-start");
+const questionBox = questionList.closest(".question-box");
+const assistDemo = document.querySelector("#assist-demo");
+const assistReset = document.querySelector("#assist-reset");
+const assistMessage = document.querySelector("#assist-message");
+const assistComparison = document.querySelector("#assist-comparison");
+const assistObservations = document.querySelector("#assist-observations");
+const assistForm = document.querySelector("#assist-form");
+const assistQuestions = document.querySelector("#assist-questions");
+const assistAnswer = document.querySelector("#assist-answer");
+const assistFill = document.querySelector("#assist-fill");
+const assistSubmit = document.querySelector("#assist-submit");
+const demoAnswer = "要我自己先把五百元转给对方个人，完成第一单才退。";
+
+let activeRun = null;
+let inputRevision = 0;
+let aiConfigured;
 const MAX_CHARACTERS = 20000;
 let isSubmitting = false;
 const examples = {
   job: "招聘方：线上客服每天三百，先交五百培训费才能排班，今晚不交名额就没了。",
+  assist: "对方说要把五百元放到他们的系统里，才会给我开接单权限。这笔钱之后能退。",
   rental: "出租方：我在海外，不能看房，你先转一个月租金，收到钱就寄钥匙和租约。",
 };
 
@@ -92,6 +110,7 @@ exampleButtons.forEach((button) => {
     const scenarioName = button.dataset.scenario;
     conversation.value = examples[exampleName] ?? "";
     document.querySelector(`input[name="scenario"][value="${scenarioName}"]`)?.click();
+    clearAnalysis();
     updateInputState();
     conversation.focus();
   });
@@ -135,7 +154,7 @@ function renderSignals(signals) {
     heading.append(description, code);
 
     const evidenceLabel = document.createElement("strong");
-    evidenceLabel.textContent = "对话原文";
+    evidenceLabel.textContent = "提交原文";
     const evidence = document.createElement("blockquote");
     evidence.textContent = `“${signal.evidence_quote}”`;
 
@@ -221,7 +240,7 @@ function renderSources(sources) {
   });
 }
 
-function renderReport(report) {
+function renderReport(report, focus = true) {
   if (
     !analysisResult ||
     !resultKicker ||
@@ -259,8 +278,10 @@ function renderReport(report) {
   replaceListItems(limitationList, report.limitations);
 
   analysisResult.hidden = false;
-  analysisResult.focus({ preventScroll: true });
-  analysisResult.scrollIntoView({ behavior: "smooth", block: "start" });
+  if (focus) {
+    analysisResult.focus({ preventScroll: true });
+    analysisResult.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 }
 
 function setSubmitting(submitting) {
@@ -298,7 +319,8 @@ analysisForm?.addEventListener("submit", async (event) => {
     jurisdiction: formData.get("jurisdiction"),
   };
 
-  analysisResult?.setAttribute("hidden", "");
+  clearAnalysis();
+  const revision = inputRevision;
   formMessage.textContent = "正在分析对话中的付款条件与核查信号…";
   formMessage.dataset.kind = "ready";
   setSubmitting(true);
@@ -314,10 +336,14 @@ analysisForm?.addEventListener("submit", async (event) => {
       throw new Error(report.message || "核查请求未能完成。");
     }
 
+    if (revision !== inputRevision) return;
+    activeRun = { request: requestBody, original: report, pending: false, mode: null };
+    resetAssist(activeRun);
     renderReport(report);
     formMessage.textContent = "核查完成，结果已显示在下方。";
     formMessage.dataset.kind = "ready";
   } catch (error) {
+    if (revision !== inputRevision) return;
     formMessage.textContent =
       error instanceof Error ? error.message : "暂时无法完成核查，请稍后重试。";
     formMessage.dataset.kind = "validation";
@@ -325,5 +351,122 @@ analysisForm?.addEventListener("submit", async (event) => {
     setSubmitting(false);
   }
 });
+
+function clearAnalysis() {
+  inputRevision += 1;
+  activeRun = null;
+  analysisResult.hidden = true;
+  formMessage.textContent = "";
+}
+
+function resetAssist(run) {
+  run.mode = null;
+  assistComparison.hidden = true;
+  assistObservations.hidden = true;
+  assistForm.hidden = true;
+  questionBox.hidden = false;
+  assistAnswer.value = "";
+  assistReset.hidden = true;
+  assistDemo.hidden = run.request.text !== examples.assist || run.request.scenario !== "job";
+  assistStart.hidden = aiConfigured === false;
+  assistStart.disabled = false;
+  assistDemo.disabled = false;
+  assistMessage.textContent = aiConfigured === false
+    ? "点击「AI 对照案例」完成规则核查后，可以回放已记录的模型结果。"
+    : "实时模式会将这段对话和补充回答交给已配置的模型分析。";
+}
+
+function setAssistPending(run, pending) {
+  run.pending = pending;
+  assistStart.disabled = pending;
+  assistDemo.disabled = pending;
+  assistReset.disabled = pending;
+  assistSubmit.disabled = pending;
+}
+
+async function continueAssist(mode, answer = "") {
+  const run = activeRun;
+  if (!run || run.pending) return;
+  assistMessage.textContent = mode === "live" ? "模型正在核查…" : "正在加载模型回放…";
+  setAssistPending(run, true);
+
+  try {
+    const response = await fetch("/api/assist", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...run.request, mode, answer }),
+    });
+    const result = await response.json();
+    if (activeRun !== run) return;
+    if (!response.ok) throw new Error(result.message || "辅助核查未能完成。");
+    run.mode = mode;
+    renderReport({
+      ...result.rule_report,
+      checklist: result.report.checklist,
+      sources: result.report.sources,
+    }, false);
+    const label = mode === "live" ? "实时 AI" : "模型回放";
+    const comparedStatus = statusContent[result.baseline_status].kicker;
+    assistComparison.textContent = `${answer ? "补答后规则" : "规则"}：${comparedStatus} · ${label}：${result.observations.length} 条待核实线索`;
+    assistComparison.hidden = false;
+    assistReset.hidden = false;
+    assistStart.hidden = true;
+    assistDemo.hidden = true;
+
+    const observations = result.observations.map((item) => {
+      const origin = item.origin === "answer" ? "补充回答" : "对话原文";
+      return `${origin}：“${item.quote}” · 拟核查：${item.description}`;
+    });
+    replaceListItems(assistObservations, observations);
+    assistObservations.hidden = observations.length === 0;
+    const questions = result.questions.length ? result.questions : result.report.questions;
+    document.querySelector("#assist-question-label").textContent = result.questions.length
+      ? "请补充这些信息" : "可参考规则建议补充";
+    replaceListItems(assistQuestions, questions);
+    assistForm.hidden = Boolean(answer) || !questions.length;
+    questionBox.hidden = true;
+    assistFill.hidden = mode !== "demo";
+    if (mode === "demo") assistAnswer.value = "";
+    const message = mode === "live"
+      ? `模型 ${result.engine} 已${answer ? "根据补充回答更新报告" : "完成本轮辅助核查"}。`
+      : "当前展示本地 Qwen 的预录结果。本次点击没有运行模型。";
+    assistMessage.textContent = result.rejected_signals
+      ? `${message} 已剔除 ${result.rejected_signals} 项无法校验的信号。`
+      : message;
+  } catch (error) {
+    if (activeRun === run) assistMessage.textContent = error.message || "辅助核查暂时不可用。";
+  } finally {
+    if (activeRun === run) setAssistPending(run, false);
+  }
+}
+
+conversation.addEventListener("input", clearAnalysis);
+analysisForm.addEventListener("change", (event) => {
+  if (event.target.name === "scenario") clearAnalysis();
+});
+assistStart.addEventListener("click", () => continueAssist("live"));
+assistDemo.addEventListener("click", () => continueAssist("demo"));
+assistReset.addEventListener("click", () => {
+  if (!activeRun) return;
+  renderReport(activeRun.original, false);
+  resetAssist(activeRun);
+  assistStart.focus();
+});
+assistFill.addEventListener("click", () => {
+  assistAnswer.value = demoAnswer;
+  assistAnswer.focus();
+});
+assistForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const answer = assistAnswer.value.trim();
+  if (activeRun?.mode && answer) continueAssist(activeRun.mode, answer);
+});
+fetch("/api/health")
+  .then((response) => response.json())
+  .then((health) => {
+    aiConfigured = health.ai_configured;
+    if (activeRun && !activeRun.pending && !activeRun.mode) resetAssist(activeRun);
+  })
+  .catch(() => {});
 
 updateInputState();

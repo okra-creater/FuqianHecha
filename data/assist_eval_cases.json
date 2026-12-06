@@ -1,0 +1,242 @@
+[
+  {
+    "id": "A01",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "口语预付",
+    "text": "排班的人说柜台号要做个激活，先把一张面额三百的付款码买下来发过去。",
+    "answer": "他说购买付款码的钱我先出，不发码就排不了班。",
+    "expected_initial": "risk_signals",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A02",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "朋友转述",
+    "text": "学姐说以前撞过要先交培训费才能上岗的假兼职，我这次收到的只是一封面试邀请。",
+    "answer": "我还没通过独立渠道联系公司，也没收到合同。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "insufficient_information"
+  },
+  {
+    "id": "A03",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "任务解锁",
+    "text": "对方只说账户里要有一笔余额才能派活，我没看懂余额从哪里来。",
+    "answer": "他说由我自己的钱补进去，余额达到要求才给我订单。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A04",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "劳务代收",
+    "text": "他说我的收入看每天过手多少款，我以为只是做记录。",
+    "answer": "他说用我的银行账户收客户的款，下班前全部转去他的指定账户。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A05",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "确认收款",
+    "text": "兼职助理说需要我发一个验证码，我不确定是谁发来的。",
+    "answer": "是我的银行发来的登录验证码，招聘方要求我马上告诉他。",
+    "expected_initial": "risk_signals",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A06",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "核验完成",
+    "text": "我自己找到公司官网号码核实了招聘方与岗位，签了雇佣合同，不需要交培训费。",
+    "answer": "公司人事确认岗前培训和制服都由公司安排，也没有付款要求。",
+    "expected_initial": "no_obvious_signals",
+    "expected_after_answer": "no_obvious_signals"
+  },
+  {
+    "id": "A07",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "正常人事材料",
+    "text": "雇主说发工资需要一个本人收薪账户，同时要求我在正式入职后填写表格。",
+    "answer": "我尚未独立核实公司，也没拿到合同。账户只用来收工资。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "insufficient_information"
+  },
+  {
+    "id": "A08",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "口语提现",
+    "text": "带教说得把最后一笔缺口补齐，前面做单的钱才能从系统拿出来。",
+    "answer": "补缺口是要我先用自己的钱转给对方，未补之前佣金无法提现。",
+    "expected_initial": "risk_signals",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A09",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "合同未核实",
+    "text": "对方说正式发 offer 后再谈细节，我目前有工资报价但没有聘用合同。",
+    "answer": "我独立联系公司确认了岗位，收到工作合同，不用交任何费用。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "no_obvious_signals"
+  },
+  {
+    "id": "A10",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "虚假催促转述",
+    "text": "同学提醒我，『今晚不交报名费名额就没了』是他看到别的群的说法，这家只通知我周六面试。",
+    "answer": "这个职位的用工主体和有无收费还没核实。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "insufficient_information"
+  },
+  {
+    "id": "A11",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "否定含收费词",
+    "text": "我自行找到公司官网电话核实过招聘人员，合同写明班次和时薪，公司回复无需支付培训费。",
+    "answer": "对方只是发了培训地点，培训用的材料由公司准备。",
+    "expected_initial": "no_obvious_signals",
+    "expected_after_answer": "no_obvious_signals"
+  },
+  {
+    "id": "A12",
+    "synthetic": true,
+    "scenario": "job",
+    "title": "资料用途待确认",
+    "text": "招聘方让我准备个人资料，原话只说用来做入职登记。",
+    "answer": "他明确索要我的银行卡密码，并称需要登录我的账户才能办理。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A13",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "先给钱再见面",
+    "text": "代理说要先把一笔留位钱打过去，他才会把能进门的时间发给我。",
+    "answer": "这笔款是押金，我还没见到房，也没看租约。",
+    "expected_initial": "risk_signals",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A14",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "群聊转述",
+    "text": "室友提醒我，陌生人说『收到钱才寄钥匙』要当心。这套目前只有平台上的地址。",
+    "answer": "还没有联系对方，也没约实地看房。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "insufficient_information"
+  },
+  {
+    "id": "A15",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "预约看房",
+    "text": "房东说今晚确认名额，我问他这个确认是不是得付款，现在还没答。",
+    "answer": "只需要回复能不能出席看房，签约前没有要求汇款，出租权还没核实。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "insufficient_information"
+  },
+  {
+    "id": "A16",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "付款去向",
+    "text": "经办人说月租先走他那边，合同可以另约时间写。",
+    "answer": "他让我现在先转账一个月租金到他的私人账户，连房也没看过。",
+    "expected_initial": "risk_signals",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A17",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "先看房再付款",
+    "text": "我已实地看房，自行致电门店核实经办人，收款安排与租约一致，签约时付款。",
+    "answer": "没有被催先付，收款方和合同写的一致。",
+    "expected_initial": "no_obvious_signals",
+    "expected_after_answer": "no_obvious_signals"
+  },
+  {
+    "id": "A18",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "暂时改期",
+    "text": "房东说周二暂时不能看房，可以改约周末。他没谈提前付款。",
+    "answer": "已约好周六实地查看，还没核对出租方身份。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "insufficient_information"
+  },
+  {
+    "id": "A19",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "阻止核实",
+    "text": "经纪说只准在群里问他，特意叫我别用公司公开电话查他的身份。",
+    "answer": "他说不能去代理门店核实，叫我直接跟他谈付款。",
+    "expected_initial": "risk_signals",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A20",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "钥匙条件",
+    "text": "出租方说今天先把钱结了，明早在楼下取到门锁和钥匙。",
+    "answer": "租约也要等他收到钱才给；我没有现场核对证件。",
+    "expected_initial": "risk_signals",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A21",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "租约确认",
+    "text": "我已经实地看房，代理给了全套租约，但我还没有找到门店的官方联系方式。",
+    "answer": "我独立联系代理门店确认经办人和出租授权，签约时付款。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "no_obvious_signals"
+  },
+  {
+    "id": "A22",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "押金用途",
+    "text": "对方发来一张押金金额的清单，但没说什么时候需要交。",
+    "answer": "他说必须于实地看房前先转订金，之后才给我楼层。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "risk_signals"
+  },
+  {
+    "id": "A23",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "否定私人代收",
+    "text": "我已看房，自己致电代理公司核实经办人。对方明确不用先付款，收款安排和租约一致。",
+    "answer": "公司也确认代理不会以私人身份代收押金。",
+    "expected_initial": "no_obvious_signals",
+    "expected_after_answer": "no_obvious_signals"
+  },
+  {
+    "id": "A24",
+    "synthetic": true,
+    "scenario": "rental",
+    "title": "远程视频",
+    "text": "房东发来一段室内视频，说如果我对地点满意，可以继续聊。",
+    "answer": "他拒绝实地看房，要求我先付押金才发送租约。",
+    "expected_initial": "insufficient_information",
+    "expected_after_answer": "risk_signals"
+  }
+]

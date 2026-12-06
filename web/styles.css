@@ -1261,3 +1261,58 @@ footer p {
     scroll-behavior: auto !important;
   }
 }
+
+.assist-block {
+  margin-bottom: 24px;
+  padding: 18px 20px;
+  border: 1px solid #bed9d0;
+  border-radius: 14px;
+  background: #f1f8f5;
+}
+.assist-block h4, .assist-block h5, .assist-block p {
+  margin: 0 0 10px;
+}
+.assist-block .form-message:empty {
+  display: none;
+}
+.assist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+.assist-actions button {
+  padding: 7px 12px;
+  color: #114f41;
+  background: #fff;
+  border: 1px solid #a8c9be;
+  border-radius: 7px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+}
+.assist-actions button:disabled {
+  cursor: wait;
+  opacity: .6;
+}
+.assist-actions button:focus-visible {
+  outline: 2px solid #15735d;
+  outline-offset: 2px;
+}
+.assist-block label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 650;
+}
+.assist-block textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 6px;
+  padding: 8px 10px;
+  background: #fff;
+  border: 1px solid #a8c9be;
+  border-radius: 7px;
+  color: inherit;
+  font: inherit;
+}

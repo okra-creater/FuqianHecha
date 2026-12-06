@@ -14,6 +14,12 @@
 5. 查看健康检查：`http://127.0.0.1:8000/api/health`。
 6. 验证完成后运行 `docker compose down`。
 
+## Render 免费版
+
+打开 [Render 部署页](https://render.com/deploy?repo=https://github.com/okra-creater/FuqianHecha)，登录后核对只创建一项 Free Web Service，再启动部署。仓库根目录的 `render.yaml` 已配置 Docker 运行时、新加坡区域、端口 `8000` 和健康检查 `/api/health`。部署完成后，使用控制台显示的 HTTPS 地址。
+
+公开版支持规则核查与模型实测回放。打开「AI 对照案例」，完成规则核查后选择「回放模型实测」，填入演示回答并更新报告。发布新版时，可在 Render 控制台手动部署最新提交。空闲 15 分钟后免费服务会休眠，首次访问可能要等约 1 分钟。[Render 免费版说明](https://render.com/docs/free)
+
 ## 安全边界
 
 - `.env` 和 `.env.*` 已被 Git 与 Docker 构建上下文忽略，只有 `.env.example` 可以提交。
@@ -23,9 +29,9 @@
 - 页面设置了内容安全策略、禁止嵌入、禁用摄像头、麦克风与定位。
 - 应用不记录用户提交的对话正文。
 
-## 上云前仍需完成
+## 自管云服务器
 
-Docker 只解决应用打包与运行。真正绑定公网域名时，还需要在服务器上完成：
+如果使用腾讯云或阿里云的虚拟服务器，可按以下步骤配置公网访问：
 
 1. 安装并更新 Docker。
 2. 配置云防火墙或安全组，只开放 SSH、HTTP 和 HTTPS 所需端口。

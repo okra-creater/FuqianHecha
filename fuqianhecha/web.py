@@ -12,6 +12,7 @@ from typing import Any
 from urllib.parse import urlsplit
 
 from .analyzer import BaselineAnalyzer
+from .assist import AssistUnavailable, ModelConfig, run_assist
 
 
 STATIC_ROOT = Path(__file__).resolve().parents[1] / "web"
@@ -86,6 +87,36 @@ def analyze_payload(
     return 200, report.to_dict()
 
 
+def assist_payload(
+    payload: Any, analyzer: BaselineAnalyzer = ANALYZER,
+) -> tuple[int, dict[str, Any]]:
+    if not isinstance(payload, dict):
+        return 400, {"error": "invalid_request", "message": "请求正文必须是 JSON 对象。"}
+    try:
+        result = run_assist(
+            analyzer, payload.get("text"), payload.get("scenario", "auto"),
+            payload.get("jurisdiction", "HK"), payload.get("answer", ""),
+            mode=payload.get("mode", "live"),
+        )
+    except (TypeError, ValueError) as error:
+        return 400, {"error": "invalid_request", "message": str(error)}
+    except AssistUnavailable as error:
+        return 503, {"error": "assist_unavailable", "message": str(error)}
+    return 200, result
+
+
+_ANALYSIS_ROUTES = {"/api/analyze": analyze_payload, "/api/assist": assist_payload}
+
+
+def health_payload() -> dict[str, Any]:
+    return {
+        "status": "ok",
+        "service": "fuqianhecha-web",
+        "analysis_api": "connected",
+        "ai_configured": ModelConfig.from_env() is not None,
+    }
+
+
 class WebRequestHandler(BaseHTTPRequestHandler):
     """Serve the local interface and its analysis endpoint."""
 
@@ -95,14 +126,7 @@ class WebRequestHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:  # noqa: N802 - required by BaseHTTPRequestHandler
         path = urlsplit(self.path).path
         if path == "/api/health":
-            self._send_json(
-                200,
-                {
-                    "status": "ok",
-                    "service": "fuqianhecha-web",
-                    "analysis_api": "connected",
-                },
-            )
+            self._send_json(200, health_payload())
             return
 
         asset = _STATIC_ROUTES.get(path)
@@ -120,7 +144,8 @@ class WebRequestHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:  # noqa: N802 - required by BaseHTTPRequestHandler
         path = urlsplit(self.path).path
-        if path != "/api/analyze":
+        handler = _ANALYSIS_ROUTES.get(path)
+        if handler is None:
             self._send_json(404, {"error": "not_found"})
             return
 
@@ -165,7 +190,7 @@ class WebRequestHandler(BaseHTTPRequestHandler):
             )
             return
 
-        status, response_payload = analyze_payload(payload, self.analyzer)
+        status, response_payload = handler(payload, self.analyzer)
         self._send_json(status, response_payload)
 
     def _send_json(self, status: int, payload: dict[str, Any]) -> None:
@@ -198,13 +223,7 @@ def application(environ: dict[str, Any], start_response: Any) -> list[bytes]:
 
     if method == "GET" and path == "/api/health":
         status = 200
-        content = json.dumps(
-            {
-                "status": "ok",
-                "service": "fuqianhecha-web",
-                "analysis_api": "connected",
-            }
-        ).encode("utf-8")
+        content = json.dumps(health_payload()).encode("utf-8")
     elif method == "GET" and path in _STATIC_ROUTES:
         filename, content_type = _STATIC_ROUTES[path]
         try:
@@ -214,8 +233,8 @@ def application(environ: dict[str, Any], start_response: Any) -> list[bytes]:
             status = 500
             content_type = "application/json; charset=utf-8"
             content = json.dumps({"error": "static_asset_missing"}).encode("utf-8")
-    elif method == "POST" and path == "/api/analyze":
-        status, content = _wsgi_analysis_response(environ)
+    elif method == "POST" and path in _ANALYSIS_ROUTES:
+        status, content = _wsgi_analysis_response(environ, _ANALYSIS_ROUTES[path])
     elif method not in {"GET", "POST"}:
         status = 405
         content = json.dumps({"error": "method_not_allowed"}).encode("utf-8")
@@ -229,7 +248,7 @@ def application(environ: dict[str, Any], start_response: Any) -> list[bytes]:
     return [content]
 
 
-def _wsgi_analysis_response(environ: dict[str, Any]) -> tuple[int, bytes]:
+def _wsgi_analysis_response(environ: dict[str, Any], handler) -> tuple[int, bytes]:
     """Read and validate one WSGI analysis request."""
 
     media_type = str(environ.get("CONTENT_TYPE", "")).partition(";")[0].strip().lower()
@@ -258,7 +277,7 @@ def _wsgi_analysis_response(environ: dict[str, Any]) -> tuple[int, bytes]:
     except (UnicodeDecodeError, json.JSONDecodeError):
         return _json_response_bytes(400, "invalid_json", "请求正文不是有效 JSON。")
 
-    status, response_payload = analyze_payload(payload)
+    status, response_payload = handler(payload)
     return status, json.dumps(response_payload, ensure_ascii=False).encode("utf-8")
 
 

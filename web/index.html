@@ -113,6 +113,7 @@
                     <span>试用示例</span>
                     <button type="button" data-example="job" data-scenario="job">兼职</button>
                     <button type="button" data-example="rental" data-scenario="rental">租房</button>
+                    <button type="button" data-example="assist" data-scenario="job">AI 对照案例</button>
                   </div>
                 </div>
               </div>
@@ -170,6 +171,28 @@
                 <span id="result-version"></span>
               </div>
             </div>
+
+            <section class="result-block assist-block" id="assist-panel" aria-labelledby="assist-title">
+              <h4 id="assist-title">继续核查</h4>
+              <p id="assist-comparison" hidden></p>
+              <div class="assist-actions">
+                <button type="button" id="assist-start">AI 辅助核查</button>
+                <button type="button" id="assist-demo" hidden>回放模型实测</button>
+                <button type="button" id="assist-reset" hidden>查看原始规则结果</button>
+              </div>
+              <p class="form-message" id="assist-message" role="status"></p>
+              <ul class="plain-list" id="assist-observations" hidden></ul>
+              <form id="assist-form" hidden>
+                <h5 id="assist-question-label">请补充这些信息</h5>
+                <ul class="plain-list" id="assist-questions"></ul>
+                <label for="assist-answer">补充回答</label>
+                <textarea id="assist-answer" maxlength="1500" rows="3" required></textarea>
+                <div class="assist-actions">
+                  <button type="button" id="assist-fill" hidden>填入演示回答</button>
+                  <button type="submit" id="assist-submit">更新核查报告</button>
+                </div>
+              </form>
+            </section>
 
             <section class="result-block" id="signals-section">
               <div class="result-block-heading">
